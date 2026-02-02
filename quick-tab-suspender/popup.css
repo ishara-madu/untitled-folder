@@ -1,0 +1,227 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --primary-color: #3b82f6;
+  --primary-hover: #2563eb;
+  --secondary-bg: #f3f4f6;
+  --border-color: #e5e7eb;
+  --danger-color: #ef4444;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #1f2937;
+    --text-color: #f3f4f6;
+    --primary-color: #60a5fa;
+    --primary-hover: #3b82f6;
+    --secondary-bg: #374151;
+    --border-color: #4b5563;
+  }
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  width: 350px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+  padding: 16px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 14px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  color: var(--text-color);
+  opacity: 0.7;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+#settings-btn {
+  font-size: 18px;
+  padding: 4px;
+  color: var(--text-color);
+}
+
+.primary-btn {
+  width: 100%;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  transition: background-color 0.2s;
+}
+
+.primary-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+.hint {
+  font-size: 12px;
+  opacity: 0.7;
+  margin: 0;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.settings-panel {
+  background-color: var(--secondary-bg);
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.settings-panel.hidden {
+  display: none;
+}
+
+.settings-panel h3 {
+  margin-top: 0;
+  font-size: 14px;
+}
+
+.setting-row {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.setting-row input[type="text"],
+.setting-row input[type="number"] {
+  padding: 6px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  margin-top: 4px;
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+
+.sessions-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.session-item {
+  background-color: var(--secondary-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.session-name {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.session-meta {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.session-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.btn-small {
+  padding: 4px 8px;
+  background-color: var(--bg-color);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  font-size: 12px;
+}
+
+.btn-restore {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-delete {
+  color: var(--danger-color);
+  border-color: var(--danger-color);
+}
+
+.tab-preview {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  margin-top: 4px;
+  opacity: 0.8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tab-preview img {
+  width: 14px;
+  height: 14px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.5;
+  font-size: 13px;
+}
+
+footer {
+  margin-top: 16px;
+  text-align: center;
+  border-top: 1px solid var(--border-color);
+  padding-top: 12px;
+}
+
+.support-link {
+  color: var(--text-color);
+  font-size: 12px;
+  opacity: 0.7;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.support-link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Tab Suspender</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Quick Tab Suspender</h1>
+      <button id="settings-btn" aria-label="Settings">⚙️</button>
+    </header>
+
+    <div class="main-actions">
+      <button id="suspend-btn" class="primary-btn">Suspend & Save All Tabs</button>
+      <p class="hint">Saves all tabs in this window (except active) and closes them.</p>
+    </div>
+
+    <div id="settings-panel" class="settings-panel hidden">
+      <h3>Settings</h3>
+      <label>
+        <input type="checkbox" id="auto-suspend-toggle">
+        Enable Auto-Suspend
+      </label>
+      <div class="setting-row">
+        <span>Suspend after (mins):</span>
+        <input type="number" id="suspend-time" min="1" value="30">
+      </div>
+      <div class="setting-row">
+        <span>Exclude domains:</span>
+        <input type="text" id="exclude-domains" placeholder="example.com, google.com">
+      </div>
+    </div>
+
+    <div class="sessions-list">
+      <h2>Saved Sessions</h2>
+      <ul id="session-list">
+        <!-- Sessions will be populated here -->
+      </ul>
+      <div id="empty-state" class="empty-state hidden">No saved sessions</div>
+    </div>
+
+    <footer>
+      <button id="support-btn" class="support-link">☕ Support Development</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+
+</html>
